@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "baipiao-radar"
+version = "0.1.0"
+description = "免费 AI 额度到期雷达：先用快过期的，别让白嫖清零"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+baipiao-radar = "baipiao_radar:main"
+
+[tool.setuptools]
+py-modules = ["baipiao_radar"]
